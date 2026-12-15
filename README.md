@@ -1,17 +1,16 @@
 # file_normalization_tools
 Tools for normalizing files for digital preservation.
 
-wpd_to_pdf-a.sh
-The tool wpd_to_pdf-a.sh converts a directory of WPD files into PDF/A files using Libre Office in a MacOS environment. Note that Libre Office must be installed.
+fix_extensions.py
+The tool fix_extensions.py identifies extension mismatches and replaces with the correct extension. This is helpful when using a separate script to convert files from one format into another. 
 
 **How to run it**
 
-Download the file wpd_to_pdf-a.sh to your Desktop.
+Download the file fix_extensions.py. 
+
+Add file to the directory with extension mismatches.
 
 Open Terminal (Cmd+Space, type "Terminal").
 
-Give the script permission to run by typing:
-chmod +x ~/Desktop/convert_wpd.sh
-
 Run it:
-~/Desktop/convert_wpd.sh
+python3 fix_extensions.py --fix
